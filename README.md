@@ -1,2 +1,3 @@
-# getgeekedgame.github.io
-Get Geeked by ALMG
+# GET GEEKED
+Get Geeked is a simulator game created by ALMG.
+
